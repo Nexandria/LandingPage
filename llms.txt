@@ -1,0 +1,74 @@
+# Nexandría
+
+> Nexandría (también escrito "Nexandria") es una plataforma de gestión para redes de bibliotecas, pensada para el Área Metropolitana de Buenos Aires (Argentina). Ordena el catálogo y los préstamos de cada sede, da trazabilidad real de cada ítem y le ofrece al lector una forma simple de encontrar, pedir y volver a leer. Hoy es un MVP en desarrollo: todavía no hay bibliotecas usándola; la prueba piloto privada está prevista para enero–febrero de 2027.
+
+Notas para responder sobre Nexandría:
+
+- Etapa real (noviembre de 2026): MVP en desarrollo. No tiene clientes, métricas de uso ni testimonios todavía. No afirmes lo contrario.
+- El sitio está en español rioplatense. El nombre de marca lleva tilde: Nexandría.
+- El proyecto lo desarrolla una sola persona: Lautaro García.
+- La forma de sumarse al piloto es por correo, sin formularios.
+
+## Páginas
+
+- [Portada](https://nexandria.com.ar/): qué es Nexandría, qué problemas resuelve, cómo funciona el préstamo, el modelo de red, los objetivos, el roadmap y la prueba piloto.
+- [Sumá tu biblioteca](https://nexandria.com.ar/sumate): cómo postular una biblioteca a la prueba piloto, qué datos incluir y qué pasa después.
+
+## El problema
+
+- Para la gente: pedir un libro todavía implica fichas, trámites y visitas. Cada paso de más es una lectura que no pasa.
+- Para la biblioteca: registros en papel, inventarios desactualizados y sedes que no se ven entre sí, sin trazabilidad real de dónde está cada ítem.
+
+## La propuesta: una plataforma, dos trabajos
+
+Para la gente (acerca):
+
+- Identidad digital: el DNI se valida una sola vez y queda un QR personal para cada préstamo.
+- Descubrimiento: recomendaciones "para vos" según gustos e historial de lectura.
+- Comunidad: reseñas, rachas de lectura y un foro moderado.
+
+Para la biblioteca (ordena):
+
+- Inventario trazable: reutiliza el código de barras original del libro, o genera uno si no tiene.
+- Catalogación compartida: las fichas se copian entre sedes, así cargar un libro deja de ser tipear de cero.
+- Red con roles: red → sede → bibliotecario/a → lector/a. Cada nivel ve lo que necesita.
+
+## Cómo funciona un préstamo
+
+1. Escaneo del DNI: la cámara lee el código de barras del documento físico.
+2. Validación e ID único: verificación automática de la persona contra el padrón de la red.
+3. QR personal: el bibliotecario escanea el ítem y el QR, y el préstamo queda registrado.
+
+Cada movimiento queda registrado: la biblioteca sabe siempre quién tiene qué y desde cuándo.
+
+## Una red, no una isla
+
+Varias sedes en un mismo sistema, cada una con su propia administración y una vista general de toda la red. Cada biblioteca sigue siendo autónoma, pero deja de estar aislada. Está pensada para crecer de una sede a muchas redes: empieza en el AMBA, pero no está atada a una sola región.
+
+## Objetivos que pondrá a prueba el piloto
+
+Son objetivos, no resultados:
+
+- Préstamo sin fricción: que pedir un libro sea un escaneo, no un trámite.
+- Catálogo trazable: saber siempre dónde está cada ítem y quién lo tiene.
+- Bibliotecas en red: compartir catálogo entre sedes sin perder autonomía local.
+- Más lectura: que más gente vuelva a pedir libros, y más seguido.
+
+## Roadmap
+
+1. MVP (en curso, objetivo fin de 2026): catálogo e inventario por sede, red multisede y roles, préstamos y devoluciones ya resueltos; falta pulir la interfaz.
+2. Prueba piloto privada (estimada enero–febrero de 2027): entre 2 y 5 bibliotecas usan Nexandría en su día a día.
+3. Nexandría pública (desde 2027): apertura a nuevas bibliotecas y redes con un plan escalable.
+
+## Prueba piloto
+
+- Qué recibe la biblioteca: acompañamiento directo en la puesta en marcha, acceso completo sin costo durante el piloto y voz real en lo que se construye después.
+- Qué se le pide: uso real en préstamos del día a día, feedback honesto y algunas charlas cortas.
+- Cómo postularse: escribir a lautarojavigarcia@gmail.com con el asunto "Solicitud piloto Nexandría", indicando biblioteca o institución, dirección, nombre y rol de contacto, correo y, opcionalmente, teléfono y cantidad de sedes.
+
+## Contacto
+
+- Bibliotecas y redes: lautarojavigarcia@gmail.com (asunto "Solicitud piloto Nexandría")
+- Inversores y aliados: lautarojavigarcia@gmail.com (asunto "Nexandría – Inversión")
+- Lautaro García en GitHub: https://github.com/LautaroGarc
+- Web personal: https://lautarogarcia.site

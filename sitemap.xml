@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nexandria.com.ar/</loc></url>
-  <url><loc>https://nexandria.com.ar/sumate</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Actualizá <lastmod> solo cuando cambie el contenido de la página. -->
+  <url>
+    <loc>https://nexandria.com.ar/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <image:image>
+      <image:loc>https://nexandria.com.ar/og-image.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nexandria.com.ar/sumate</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
 </urlset>
